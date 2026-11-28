@@ -51,7 +51,7 @@ sd_aschero <- aschero %>%
   mutate(simU = map2(matU, N, ~ sim_U_wrapper(matU = .x, N = .y, nsim = 1000))) %>%
   mutate(simF = map2(matF, N, ~ sim_F_wrapper(matF = .x, N = .y, nsim = 1000))) %>%
   as_tibble() %>%
-  select(MatrixPopulation, simU, simF)
+  select(MatrixPopulation, N, simU, simF)
 
 aschero_out <- compadre %>%
   filter(SpeciesAuthor == spp, MatrixTreatment == "Unmanipulated") %>%
@@ -971,7 +971,7 @@ compadre %>%
   cdb_glimpse("MatrixComposite")
 
 eriksson_n <- read_csv("data/derived/studies/eriksson_n.csv") %>%
-  group_by(MatrixPopulation) %>%
+  group_by(MatrixPopulation, MatrixStartYear) %>%
   summarize(N = list(N)) %>%
   ungroup()
 

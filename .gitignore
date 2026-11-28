@@ -32,3 +32,9 @@ apps/**/rsconnect/
 docs/manuscript/*.docx
 docs/manuscript/manuscript_combined.Rmd
 docs/manuscript/submission/*.docx
+
+# Folders of files awaiting deletion, at any depth
+**/_to_delete/
+
+# Personal Claude Code instructions (not shared)
+CLAUDE.local.md

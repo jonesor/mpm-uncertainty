@@ -502,7 +502,7 @@ p2 <- ggplot(gprc_betas, aes(x = lag)) +
   scale_color_manual(values = model_cols) +
   scale_alpha_manual(values = model_alpha) +
   labs(
-    x = "Months before survey",
+    x = "Monthly lag (24 = survey month)",
     y = expression(paste("Temperature coefficient (", italic(b), ")"))
   ) +
   tt +

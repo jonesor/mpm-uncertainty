@@ -517,8 +517,8 @@ summarize_beta <- function(fit, label, wt = FALSE) {
   return(tibble::tibble(lag = seq_len(ncol(beta)),
                         model = label,
                         beta_med = apply(beta, 2, function(x) quantile(x, 0.50)),
-                        beta_low95 = apply(beta, 2, function(x) quantile(x, 0.05)),
-                        beta_upp95 = apply(beta, 2, function(x) quantile(x, 0.95))))
+                        beta_low95 = apply(beta, 2, function(x) quantile(x, 0.025)),
+                        beta_upp95 = apply(beta, 2, function(x) quantile(x, 0.975))))
 }
 
 # Summarize model fit statistics (LOO/WAIC) and diagnostics.

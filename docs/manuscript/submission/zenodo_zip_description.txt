@@ -3,7 +3,7 @@ Zenodo archive description
 
 Archive file
 ------------
-- Filename: mpm-uncertainty_zenodo_20261118_122531.zip
+- Filename: mpm-uncertainty_zenodo_20261127_221107.zip
 - Purpose: Reproducible snapshot of data, code, models, and manuscript sources/outputs used in the paper:
   Jones, O. R. and Simmonds, E. G. (2026) When does sampling uncertainty matter in matrix population models? Evidence from published projection matrices. Methods in Ecology and Evolution.
 
